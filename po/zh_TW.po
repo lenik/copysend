@@ -1,0 +1,220 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: copysend\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-15 20:40+0800\n"
+"Language: zh_TW\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/copysend.c:140
+msgid "failed to become clipboard owner."
+msgstr "無法成為剪貼簿擁有者。"
+
+#: src/copysend.c:250
+#, c-format
+msgid "SelectionRequest reader: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+msgstr "SelectionRequest 讀取端：win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+
+#: src/copysend.c:299
+msgid "copysend: failed to send SelectionNotify event.\n"
+msgstr "copysend：傳送 SelectionNotify 事件失敗。\n"
+
+#: src/copysend.c:332
+msgid ""
+"Usage: copysend [OPTION]... [FILE]...\n"
+"Provide clipboard items from FILE args. With no FILE args, read items from stdin.\n"
+msgstr ""
+"用法：copysend [選項]... [檔案]...\n"
+"從檔案參數提供剪貼簿項目。若未提供檔案參數，則從標準輸入讀取項目。\n"
+
+#: src/copysend.c:337
+msgid "quit on SelectionClear\n"
+msgstr "在 SelectionClear 時結束\n"
+
+#: src/copysend.c:339
+msgid "ignore current item on SelectionClear\n"
+msgstr "在 SelectionClear 時忽略目前項目\n"
+
+#: src/copysend.c:341
+msgid "send GUI notifications\n"
+msgstr "傳送圖形介面通知\n"
+
+#: src/copysend.c:343
+msgid "treat remaining command-line args as text items\n"
+msgstr "將剩餘命令列參數視為文字項目\n"
+
+#: src/copysend.c:345
+msgid "dump parsed items and quit\n"
+msgstr "輸出解析後的項目並結束\n"
+
+#: src/copysend.c:347
+msgid "enable key-triggered advance (Ctrl+V/Shift+Insert)\n"
+msgstr "啟用按鍵觸發前進（Ctrl+V/Shift+Insert）\n"
+
+#: src/copysend.c:349
+msgid "enable SelectionRequest-triggered advance\n"
+msgstr "啟用 SelectionRequest 觸發前進\n"
+
+#: src/copysend.c:351
+msgid "stdin separator: at least N blank lines (default: 1)\n"
+msgstr "標準輸入分隔符：至少 N 個空白行（預設：1）\n"
+
+#: src/copysend.c:353
+msgid "ignore early read requests for MS after claim (default: 100)\n"
+msgstr "在宣告擁有權後 MS 毫秒內忽略過早讀取請求（預設：100）\n"
+
+#: src/copysend.c:355
+msgid "do not trim/decode C escapes for stdin items\n"
+msgstr "不對標準輸入項目進行前後空白裁剪/C 跳脫解碼\n"
+
+#: src/copysend.c:357
+msgid "repeat for more verbose loggings\n"
+msgstr "重複使用以顯示更多詳細日誌\n"
+
+#: src/copysend.c:359
+msgid "show less logging messages\n"
+msgstr "顯示較少的日誌訊息\n"
+
+#: src/copysend.c:361
+msgid "display this help and exit\n"
+msgstr "顯示此說明並結束\n"
+
+#: src/copysend.c:363
+msgid "output version information and exit\n"
+msgstr "輸出版本資訊並結束\n"
+
+#: src/copysend.c:365
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "回報問題到：<%s>\n"
+
+#: src/copysend.c:433
+#, c-format
+msgid "copysend: invalid --blanklines value: %s\n"
+msgstr "copysend：無效的 --blanklines 值：%s\n"
+
+#: src/copysend.c:440
+#, c-format
+msgid "copysend: invalid --sys-window value: %s\n"
+msgstr "copysend：無效的 --sys-window 值：%s\n"
+
+#: src/copysend.c:458
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "版權所有 (C) %d %s\n"
+
+#: src/copysend.c:459
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "授權 AGPL-3.0-or-later：<https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+#: src/copysend.c:461
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "這是自由軟體：你可以自由修改並重新散布。\n"
+
+#: src/copysend.c:463
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "本專案反對 AI 剝削與 AI 霸權。\n"
+
+#: src/copysend.c:464
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "本專案反對無腦 MIT 式授權與政治幼稚 BSD 式授權。\n"
+
+#: src/copysend.c:467
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "在法律允許範圍內，不提供任何保證。\n"
+
+#: src/copysend.c:481
+msgid "copysend: -e requires at least one ITEM.\n"
+msgstr "copysend：-e 至少需要一個 ITEM。\n"
+
+#: src/copysend.c:486
+msgid "copysend: failed to parse -e items.\n"
+msgstr "copysend：解析 -e 項目失敗。\n"
+
+#: src/copysend.c:496
+#, c-format
+msgid "copysend: failed to read file: %s\n"
+msgstr "copysend：讀取檔案失敗：%s\n"
+
+#: src/copysend.c:509
+#, c-format
+msgid "copysend: failed to parse file: %s\n"
+msgstr "copysend：解析檔案失敗：%s\n"
+
+#: src/copysend.c:518
+msgid "copysend: failed to read stdin.\n"
+msgstr "copysend：讀取標準輸入失敗。\n"
+
+#: src/copysend.c:524
+msgid "copysend: failed to read stdin items.\n"
+msgstr "copysend：讀取標準輸入項目失敗。\n"
+
+#: src/copysend.c:530
+msgid "copysend: no items to copy.\n"
+msgstr "copysend：沒有可複製的項目。\n"
+
+#: src/copysend.c:552
+msgid "copysend: failed to open X display.\n"
+msgstr "copysend：開啟 X 顯示失敗。\n"
+
+#: src/copysend.c:559
+msgid "failed to create X window."
+msgstr "建立 X 視窗失敗。"
+
+#: src/copysend.c:570
+msgid "failed to resolve required X atoms."
+msgstr "解析所需的 X atoms 失敗。"
+
+#: src/copysend.c:577
+msgid "Ready. Try pasting into any window..."
+msgstr "已就緒。請嘗試在任意視窗貼上..."
+
+#: src/copysend.c:593
+msgid "Copied current item to clipboard; waiting for paste."
+msgstr "已將目前項目複製到剪貼簿；等待貼上。"
+
+#: src/copysend.c:596
+msgid "Waiting for selection request..."
+msgstr "正在等待 selection request..."
+
+#: src/copysend.c:607 src/notify.c:52
+msgid "Clipboard ownership lost before paste; re-copying current item."
+msgstr "貼上前剪貼簿擁有權已遺失；正在重新複製目前項目。"
+
+#: src/copysend.c:641
+msgid "Ignoring request with CurrentTime (likely non-user read)."
+msgstr "忽略帶有 CurrentTime 的請求（很可能是非使用者讀取）。"
+
+#: src/copysend.c:647
+msgid "Ignoring clipboard-manager requestor."
+msgstr "忽略來自剪貼簿管理器的請求端。"
+
+#: src/copysend.c:655 src/copysend.c:675
+#, c-format
+msgid "Paste detected; sent: %s"
+msgstr "偵測到貼上；已送出：%s"
+
+#: src/copysend.c:660
+msgid "Ignoring request without enabled selection-request trigger."
+msgstr "已忽略此請求：尚未啟用 selection-request 前進觸發。"
+
+#: src/copysend.c:667
+#, c-format
+msgid "Ignoring early request within system window (%d ms)."
+msgstr "忽略系統保護視窗內的過早請求（%d 毫秒）。"
+
+#: src/notify.c:23
+#, c-format
+msgid "copysend: notify unavailable: %s\n"
+msgstr "copysend：通知不可用：%s\n"
+
+#: src/notify.c:43
+#, c-format
+msgid "copysend: notify failed: %s\n"
+msgstr "copysend：通知傳送失敗：%s\n"
+
+#: src/notify.c:51
+msgid "Recovering Clipboard"
+msgstr "正在恢復剪貼簿"

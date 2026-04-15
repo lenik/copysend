@@ -1,0 +1,9 @@
+copysend (1.0.0) testing; urgency=medium
+
+  * Rework copysend into a sequential X11 clipboard sender.
+  * Add file/stdin/expr item parsing with markdown and JSON support.
+  * Add key/selection trigger controls, manager filtering, and i18n updates.
+  * Split parsers/notifications into dedicated modules with unit tests.
+  * Refresh README, bash completion, and manual page.
+
+ -- Lenik (谢继雷) <lenik@bodz.net>  Wed, 15 Apr 2026 12:00:00 +0000

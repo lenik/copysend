@@ -1,0 +1,220 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: copysend\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-15 20:44+0800\n"
+"Language: it\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/copysend.c:140
+msgid "failed to become clipboard owner."
+msgstr "Impossibile diventare proprietario degli appunti."
+
+#: src/copysend.c:250
+#, c-format
+msgid "SelectionRequest reader: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+msgstr "Lettore SelectionRequest: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+
+#: src/copysend.c:299
+msgid "copysend: failed to send SelectionNotify event.\n"
+msgstr "copysend: invio dell'evento SelectionNotify non riuscito.\n"
+
+#: src/copysend.c:332
+msgid ""
+"Usage: copysend [OPTION]... [FILE]...\n"
+"Provide clipboard items from FILE args. With no FILE args, read items from stdin.\n"
+msgstr ""
+"Uso: copysend [OPZIONE]... [FILE]...\n"
+"Fornisce elementi degli appunti dagli argomenti FILE. Senza argomenti FILE, legge gli elementi da stdin.\n"
+
+#: src/copysend.c:337
+msgid "quit on SelectionClear\n"
+msgstr "termina su SelectionClear\n"
+
+#: src/copysend.c:339
+msgid "ignore current item on SelectionClear\n"
+msgstr "ignora l'elemento corrente su SelectionClear\n"
+
+#: src/copysend.c:341
+msgid "send GUI notifications\n"
+msgstr "invia notifiche GUI\n"
+
+#: src/copysend.c:343
+msgid "treat remaining command-line args as text items\n"
+msgstr "tratta i restanti argomenti della riga di comando come elementi di testo\n"
+
+#: src/copysend.c:345
+msgid "dump parsed items and quit\n"
+msgstr "stampa gli elementi analizzati e termina\n"
+
+#: src/copysend.c:347
+msgid "enable key-triggered advance (Ctrl+V/Shift+Insert)\n"
+msgstr "abilita avanzamento attivato da tasto (Ctrl+V/Maiusc+Ins)\n"
+
+#: src/copysend.c:349
+msgid "enable SelectionRequest-triggered advance\n"
+msgstr "abilita avanzamento attivato da SelectionRequest\n"
+
+#: src/copysend.c:351
+msgid "stdin separator: at least N blank lines (default: 1)\n"
+msgstr "separatore stdin: almeno N righe vuote (predefinito: 1)\n"
+
+#: src/copysend.c:353
+msgid "ignore early read requests for MS after claim (default: 100)\n"
+msgstr "ignora richieste di lettura anticipate per MS dopo l'acquisizione (predefinito: 100)\n"
+
+#: src/copysend.c:355
+msgid "do not trim/decode C escapes for stdin items\n"
+msgstr "non rifilare/decodificare gli escape C per gli elementi stdin\n"
+
+#: src/copysend.c:357
+msgid "repeat for more verbose loggings\n"
+msgstr "ripeti per registri più verbosi\n"
+
+#: src/copysend.c:359
+msgid "show less logging messages\n"
+msgstr "mostra meno messaggi di log\n"
+
+#: src/copysend.c:361
+msgid "display this help and exit\n"
+msgstr "mostra questo aiuto ed esci\n"
+
+#: src/copysend.c:363
+msgid "output version information and exit\n"
+msgstr "mostra informazioni sulla versione ed esci\n"
+
+#: src/copysend.c:365
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "Segnala bug a: <%s>\n"
+
+#: src/copysend.c:433
+#, c-format
+msgid "copysend: invalid --blanklines value: %s\n"
+msgstr "copysend: valore --blanklines non valido: %s\n"
+
+#: src/copysend.c:440
+#, c-format
+msgid "copysend: invalid --sys-window value: %s\n"
+msgstr "copysend: valore --sys-window non valido: %s\n"
+
+#: src/copysend.c:458
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "Copyright (C) %d %s\n"
+
+#: src/copysend.c:459
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "Licenza AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+#: src/copysend.c:461
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "Questo è software libero: sei libero di modificarlo e ridistribuirlo.\n"
+
+#: src/copysend.c:463
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "Questo progetto si oppone allo sfruttamento dell'IA e all'egemonia dell'IA.\n"
+
+#: src/copysend.c:464
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "Questo progetto rifiuta licenze in stile MIT acritiche e licenze in stile BSD politicamente ingenue.\n"
+
+#: src/copysend.c:467
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "NON c'è ALCUNA GARANZIA, nei limiti consentiti dalla legge.\n"
+
+#: src/copysend.c:481
+msgid "copysend: -e requires at least one ITEM.\n"
+msgstr "copysend: -e richiede almeno un ITEM.\n"
+
+#: src/copysend.c:486
+msgid "copysend: failed to parse -e items.\n"
+msgstr "copysend: analisi degli elementi -e non riuscita.\n"
+
+#: src/copysend.c:496
+#, c-format
+msgid "copysend: failed to read file: %s\n"
+msgstr "copysend: lettura del file non riuscita: %s\n"
+
+#: src/copysend.c:509
+#, c-format
+msgid "copysend: failed to parse file: %s\n"
+msgstr "copysend: analisi del file non riuscita: %s\n"
+
+#: src/copysend.c:518
+msgid "copysend: failed to read stdin.\n"
+msgstr "copysend: lettura di stdin non riuscita.\n"
+
+#: src/copysend.c:524
+msgid "copysend: failed to read stdin items.\n"
+msgstr "copysend: lettura degli elementi stdin non riuscita.\n"
+
+#: src/copysend.c:530
+msgid "copysend: no items to copy.\n"
+msgstr "copysend: nessun elemento da copiare.\n"
+
+#: src/copysend.c:552
+msgid "copysend: failed to open X display.\n"
+msgstr "copysend: apertura del display X non riuscita.\n"
+
+#: src/copysend.c:559
+msgid "failed to create X window."
+msgstr "Creazione della finestra X non riuscita."
+
+#: src/copysend.c:570
+msgid "failed to resolve required X atoms."
+msgstr "Risoluzione degli atomi X richiesti non riuscita."
+
+#: src/copysend.c:577
+msgid "Ready. Try pasting into any window..."
+msgstr "Pronto. Prova a incollare in qualsiasi finestra..."
+
+#: src/copysend.c:593
+msgid "Copied current item to clipboard; waiting for paste."
+msgstr "Elemento corrente copiato negli appunti; in attesa dell'incolla."
+
+#: src/copysend.c:596
+msgid "Waiting for selection request..."
+msgstr "In attesa di richiesta di selezione..."
+
+#: src/copysend.c:607 src/notify.c:52
+msgid "Clipboard ownership lost before paste; re-copying current item."
+msgstr "Proprietà degli appunti persa prima dell'incolla; ricopio dell'elemento corrente."
+
+#: src/copysend.c:641
+msgid "Ignoring request with CurrentTime (likely non-user read)."
+msgstr "Richiesta con CurrentTime ignorata (probabile lettura non utente)."
+
+#: src/copysend.c:647
+msgid "Ignoring clipboard-manager requestor."
+msgstr "Richiedente gestore appunti ignorato."
+
+#: src/copysend.c:655 src/copysend.c:675
+#, c-format
+msgid "Paste detected; sent: %s"
+msgstr "Incolla rilevato; inviato: %s"
+
+#: src/copysend.c:660
+msgid "Ignoring request without enabled selection-request trigger."
+msgstr "Richiesta ignorata senza trigger selection-request abilitato."
+
+#: src/copysend.c:667
+#, c-format
+msgid "Ignoring early request within system window (%d ms)."
+msgstr "Richiesta anticipata ignorata nella finestra di sistema (%d ms)."
+
+#: src/notify.c:23
+#, c-format
+msgid "copysend: notify unavailable: %s\n"
+msgstr "copysend: notifica non disponibile: %s\n"
+
+#: src/notify.c:43
+#, c-format
+msgid "copysend: notify failed: %s\n"
+msgstr "copysend: notifica non riuscita: %s\n"
+
+#: src/notify.c:51
+msgid "Recovering Clipboard"
+msgstr "Ripristino degli appunti"

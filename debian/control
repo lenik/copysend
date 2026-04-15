@@ -1,0 +1,18 @@
+Source: copysend
+Section: utils
+Priority: optional
+Maintainer: Lenik <copysend@bodz.net>
+Build-Depends: debhelper-compat (= 13), meson, ninja-build, pkgconf, check, libbas-c-dev, libglib2.0-dev, libx11-dev
+Standards-Version: 4.6.0
+Homepage: https://github.com/lenik/copysend
+Rules-Requires-Root: no
+
+Package: copysend
+Architecture: any
+Depends: 
+    ${shlibs:Depends}, 
+    ${misc:Depends}
+Description: Sequential clipboard sender for X11 workflows
+ copysend serves clipboard items one by one and advances on paste events.
+ It supports file/stdin/command-line item sources, markdown and JSON parsing,
+ configurable paste-trigger policies, gettext translations, and Check tests.

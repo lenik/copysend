@@ -1,0 +1,220 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: copysend\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-15 20:40+0800\n"
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/copysend.c:140
+msgid "failed to become clipboard owner."
+msgstr "클립보드 소유자가 되지 못했습니다."
+
+#: src/copysend.c:250
+#, c-format
+msgid "SelectionRequest reader: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+msgstr "SelectionRequest 읽기 측: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+
+#: src/copysend.c:299
+msgid "copysend: failed to send SelectionNotify event.\n"
+msgstr "copysend: SelectionNotify 이벤트 전송에 실패했습니다.\n"
+
+#: src/copysend.c:332
+msgid ""
+"Usage: copysend [OPTION]... [FILE]...\n"
+"Provide clipboard items from FILE args. With no FILE args, read items from stdin.\n"
+msgstr ""
+"사용법: copysend [OPTION]... [FILE]...\n"
+"FILE 인자에서 클립보드 항목을 가져옵니다. FILE 인자가 없으면 표준 입력에서 읽습니다.\n"
+
+#: src/copysend.c:337
+msgid "quit on SelectionClear\n"
+msgstr "SelectionClear 시 종료\n"
+
+#: src/copysend.c:339
+msgid "ignore current item on SelectionClear\n"
+msgstr "SelectionClear 시 현재 항목 무시\n"
+
+#: src/copysend.c:341
+msgid "send GUI notifications\n"
+msgstr "GUI 알림 전송\n"
+
+#: src/copysend.c:343
+msgid "treat remaining command-line args as text items\n"
+msgstr "남은 명령줄 인자를 텍스트 항목으로 처리\n"
+
+#: src/copysend.c:345
+msgid "dump parsed items and quit\n"
+msgstr "파싱된 항목을 출력하고 종료\n"
+
+#: src/copysend.c:347
+msgid "enable key-triggered advance (Ctrl+V/Shift+Insert)\n"
+msgstr "키 트리거 진행 활성화 (Ctrl+V/Shift+Insert)\n"
+
+#: src/copysend.c:349
+msgid "enable SelectionRequest-triggered advance\n"
+msgstr "SelectionRequest 트리거 진행 활성화\n"
+
+#: src/copysend.c:351
+msgid "stdin separator: at least N blank lines (default: 1)\n"
+msgstr "표준 입력 구분자: 최소 N개의 빈 줄 (기본값: 1)\n"
+
+#: src/copysend.c:353
+msgid "ignore early read requests for MS after claim (default: 100)\n"
+msgstr "소유권 획득 후 MS밀리초 내 초기 읽기 요청 무시 (기본값: 100)\n"
+
+#: src/copysend.c:355
+msgid "do not trim/decode C escapes for stdin items\n"
+msgstr "표준 입력 항목의 공백 트림/C 이스케이프 디코딩 비활성화\n"
+
+#: src/copysend.c:357
+msgid "repeat for more verbose loggings\n"
+msgstr "더 자세한 로그를 보려면 반복 지정\n"
+
+#: src/copysend.c:359
+msgid "show less logging messages\n"
+msgstr "로그 메시지를 더 적게 표시\n"
+
+#: src/copysend.c:361
+msgid "display this help and exit\n"
+msgstr "도움말을 표시하고 종료\n"
+
+#: src/copysend.c:363
+msgid "output version information and exit\n"
+msgstr "버전 정보를 표시하고 종료\n"
+
+#: src/copysend.c:365
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "버그 제보: <%s>\n"
+
+#: src/copysend.c:433
+#, c-format
+msgid "copysend: invalid --blanklines value: %s\n"
+msgstr "copysend: 잘못된 --blanklines 값: %s\n"
+
+#: src/copysend.c:440
+#, c-format
+msgid "copysend: invalid --sys-window value: %s\n"
+msgstr "copysend: 잘못된 --sys-window 값: %s\n"
+
+#: src/copysend.c:458
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "저작권 (C) %d %s\n"
+
+#: src/copysend.c:459
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "라이선스 AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+#: src/copysend.c:461
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "이것은 자유 소프트웨어이며 자유롭게 수정 및 재배포할 수 있습니다.\n"
+
+#: src/copysend.c:463
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "이 프로젝트는 AI 착취와 AI 패권에 반대합니다.\n"
+
+#: src/copysend.c:464
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "이 프로젝트는 무비판적 MIT식 라이선스와 정치적으로 어리석은 BSD식 라이선스를 거부합니다.\n"
+
+#: src/copysend.c:467
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "법이 허용하는 한 어떠한 보증도 없습니다.\n"
+
+#: src/copysend.c:481
+msgid "copysend: -e requires at least one ITEM.\n"
+msgstr "copysend: -e에는 최소 하나의 ITEM이 필요합니다.\n"
+
+#: src/copysend.c:486
+msgid "copysend: failed to parse -e items.\n"
+msgstr "copysend: -e 항목 파싱에 실패했습니다.\n"
+
+#: src/copysend.c:496
+#, c-format
+msgid "copysend: failed to read file: %s\n"
+msgstr "copysend: 파일 읽기에 실패했습니다: %s\n"
+
+#: src/copysend.c:509
+#, c-format
+msgid "copysend: failed to parse file: %s\n"
+msgstr "copysend: 파일 파싱에 실패했습니다: %s\n"
+
+#: src/copysend.c:518
+msgid "copysend: failed to read stdin.\n"
+msgstr "copysend: 표준 입력 읽기에 실패했습니다.\n"
+
+#: src/copysend.c:524
+msgid "copysend: failed to read stdin items.\n"
+msgstr "copysend: 표준 입력 항목 읽기에 실패했습니다.\n"
+
+#: src/copysend.c:530
+msgid "copysend: no items to copy.\n"
+msgstr "copysend: 복사할 항목이 없습니다.\n"
+
+#: src/copysend.c:552
+msgid "copysend: failed to open X display.\n"
+msgstr "copysend: X 디스플레이를 열지 못했습니다.\n"
+
+#: src/copysend.c:559
+msgid "failed to create X window."
+msgstr "X 창 생성에 실패했습니다."
+
+#: src/copysend.c:570
+msgid "failed to resolve required X atoms."
+msgstr "필수 X atom 확인에 실패했습니다."
+
+#: src/copysend.c:577
+msgid "Ready. Try pasting into any window..."
+msgstr "준비되었습니다. 아무 창에서나 붙여넣기를 시도해 보세요..."
+
+#: src/copysend.c:593
+msgid "Copied current item to clipboard; waiting for paste."
+msgstr "현재 항목을 클립보드에 복사했습니다. 붙여넣기를 기다리는 중입니다."
+
+#: src/copysend.c:596
+msgid "Waiting for selection request..."
+msgstr "selection request 대기 중..."
+
+#: src/copysend.c:607 src/notify.c:52
+msgid "Clipboard ownership lost before paste; re-copying current item."
+msgstr "붙여넣기 전에 클립보드 소유권을 잃었습니다. 현재 항목을 다시 복사합니다."
+
+#: src/copysend.c:641
+msgid "Ignoring request with CurrentTime (likely non-user read)."
+msgstr "CurrentTime 요청을 무시합니다 (사용자 요청이 아닐 가능성)."
+
+#: src/copysend.c:647
+msgid "Ignoring clipboard-manager requestor."
+msgstr "클립보드 관리자 요청자를 무시합니다."
+
+#: src/copysend.c:655 src/copysend.c:675
+#, c-format
+msgid "Paste detected; sent: %s"
+msgstr "붙여넣기 감지; 전송됨: %s"
+
+#: src/copysend.c:660
+msgid "Ignoring request without enabled selection-request trigger."
+msgstr "selection-request 진행 트리거가 활성화되지 않아 요청을 무시했습니다."
+
+#: src/copysend.c:667
+#, c-format
+msgid "Ignoring early request within system window (%d ms)."
+msgstr "시스템 보호 구간의 조기 요청을 무시합니다 (%d ms)."
+
+#: src/notify.c:23
+#, c-format
+msgid "copysend: notify unavailable: %s\n"
+msgstr "copysend: 알림 기능을 사용할 수 없습니다: %s\n"
+
+#: src/notify.c:43
+#, c-format
+msgid "copysend: notify failed: %s\n"
+msgstr "copysend: 알림 전송에 실패했습니다: %s\n"
+
+#: src/notify.c:51
+msgid "Recovering Clipboard"
+msgstr "클립보드 복구 중"

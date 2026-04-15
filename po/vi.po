@@ -1,0 +1,220 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: copysend\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-15 20:44+0800\n"
+"Language: vi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/copysend.c:140
+msgid "failed to become clipboard owner."
+msgstr "Không thể trở thành chủ sở hữu clipboard."
+
+#: src/copysend.c:250
+#, c-format
+msgid "SelectionRequest reader: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+msgstr "Trình đọc SelectionRequest: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+
+#: src/copysend.c:299
+msgid "copysend: failed to send SelectionNotify event.\n"
+msgstr "copysend: gửi sự kiện SelectionNotify thất bại.\n"
+
+#: src/copysend.c:332
+msgid ""
+"Usage: copysend [OPTION]... [FILE]...\n"
+"Provide clipboard items from FILE args. With no FILE args, read items from stdin.\n"
+msgstr ""
+"Cách dùng: copysend [TÙY_CHỌN]... [TỆP]...\n"
+"Cung cấp các mục clipboard từ đối số TỆP. Nếu không có đối số TỆP, đọc mục từ stdin.\n"
+
+#: src/copysend.c:337
+msgid "quit on SelectionClear\n"
+msgstr "thoát khi SelectionClear\n"
+
+#: src/copysend.c:339
+msgid "ignore current item on SelectionClear\n"
+msgstr "bỏ qua mục hiện tại khi SelectionClear\n"
+
+#: src/copysend.c:341
+msgid "send GUI notifications\n"
+msgstr "gửi thông báo GUI\n"
+
+#: src/copysend.c:343
+msgid "treat remaining command-line args as text items\n"
+msgstr "xem các đối số dòng lệnh còn lại là mục văn bản\n"
+
+#: src/copysend.c:345
+msgid "dump parsed items and quit\n"
+msgstr "xuất các mục đã phân tích rồi thoát\n"
+
+#: src/copysend.c:347
+msgid "enable key-triggered advance (Ctrl+V/Shift+Insert)\n"
+msgstr "bật chuyển mục theo phím (Ctrl+V/Shift+Insert)\n"
+
+#: src/copysend.c:349
+msgid "enable SelectionRequest-triggered advance\n"
+msgstr "bật chuyển mục theo SelectionRequest\n"
+
+#: src/copysend.c:351
+msgid "stdin separator: at least N blank lines (default: 1)\n"
+msgstr "bộ tách stdin: ít nhất N dòng trống (mặc định: 1)\n"
+
+#: src/copysend.c:353
+msgid "ignore early read requests for MS after claim (default: 100)\n"
+msgstr "bỏ qua yêu cầu đọc sớm trong MS sau khi chiếm quyền (mặc định: 100)\n"
+
+#: src/copysend.c:355
+msgid "do not trim/decode C escapes for stdin items\n"
+msgstr "không cắt trắng/giải mã escape C cho mục stdin\n"
+
+#: src/copysend.c:357
+msgid "repeat for more verbose loggings\n"
+msgstr "lặp lại để ghi log chi tiết hơn\n"
+
+#: src/copysend.c:359
+msgid "show less logging messages\n"
+msgstr "hiển thị ít thông báo log hơn\n"
+
+#: src/copysend.c:361
+msgid "display this help and exit\n"
+msgstr "hiển thị trợ giúp này rồi thoát\n"
+
+#: src/copysend.c:363
+msgid "output version information and exit\n"
+msgstr "xuất thông tin phiên bản rồi thoát\n"
+
+#: src/copysend.c:365
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "Báo lỗi tại: <%s>\n"
+
+#: src/copysend.c:433
+#, c-format
+msgid "copysend: invalid --blanklines value: %s\n"
+msgstr "copysend: giá trị --blanklines không hợp lệ: %s\n"
+
+#: src/copysend.c:440
+#, c-format
+msgid "copysend: invalid --sys-window value: %s\n"
+msgstr "copysend: giá trị --sys-window không hợp lệ: %s\n"
+
+#: src/copysend.c:458
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "Bản quyền (C) %d %s\n"
+
+#: src/copysend.c:459
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "Giấy phép AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+#: src/copysend.c:461
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "Đây là phần mềm tự do: bạn có quyền sửa đổi và phân phối lại.\n"
+
+#: src/copysend.c:463
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "Dự án này phản đối sự bóc lột AI và bá quyền AI.\n"
+
+#: src/copysend.c:464
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "Dự án này bác bỏ cấp phép kiểu MIT thiếu suy xét và cấp phép kiểu BSD ngây thơ về chính trị.\n"
+
+#: src/copysend.c:467
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "KHÔNG CÓ BẤT KỲ BẢO HÀNH NÀO trong phạm vi pháp luật cho phép.\n"
+
+#: src/copysend.c:481
+msgid "copysend: -e requires at least one ITEM.\n"
+msgstr "copysend: -e yêu cầu ít nhất một ITEM.\n"
+
+#: src/copysend.c:486
+msgid "copysend: failed to parse -e items.\n"
+msgstr "copysend: phân tích các mục -e thất bại.\n"
+
+#: src/copysend.c:496
+#, c-format
+msgid "copysend: failed to read file: %s\n"
+msgstr "copysend: đọc tệp thất bại: %s\n"
+
+#: src/copysend.c:509
+#, c-format
+msgid "copysend: failed to parse file: %s\n"
+msgstr "copysend: phân tích tệp thất bại: %s\n"
+
+#: src/copysend.c:518
+msgid "copysend: failed to read stdin.\n"
+msgstr "copysend: đọc stdin thất bại.\n"
+
+#: src/copysend.c:524
+msgid "copysend: failed to read stdin items.\n"
+msgstr "copysend: đọc các mục stdin thất bại.\n"
+
+#: src/copysend.c:530
+msgid "copysend: no items to copy.\n"
+msgstr "copysend: không có mục nào để sao chép.\n"
+
+#: src/copysend.c:552
+msgid "copysend: failed to open X display.\n"
+msgstr "copysend: mở màn hình X thất bại.\n"
+
+#: src/copysend.c:559
+msgid "failed to create X window."
+msgstr "Tạo cửa sổ X thất bại."
+
+#: src/copysend.c:570
+msgid "failed to resolve required X atoms."
+msgstr "Không thể phân giải các X atom bắt buộc."
+
+#: src/copysend.c:577
+msgid "Ready. Try pasting into any window..."
+msgstr "Sẵn sàng. Hãy thử dán vào bất kỳ cửa sổ nào..."
+
+#: src/copysend.c:593
+msgid "Copied current item to clipboard; waiting for paste."
+msgstr "Đã sao chép mục hiện tại vào clipboard; đang chờ dán."
+
+#: src/copysend.c:596
+msgid "Waiting for selection request..."
+msgstr "Đang chờ yêu cầu selection..."
+
+#: src/copysend.c:607 src/notify.c:52
+msgid "Clipboard ownership lost before paste; re-copying current item."
+msgstr "Mất quyền sở hữu clipboard trước khi dán; đang sao chép lại mục hiện tại."
+
+#: src/copysend.c:641
+msgid "Ignoring request with CurrentTime (likely non-user read)."
+msgstr "Bỏ qua yêu cầu có CurrentTime (có thể không phải đọc do người dùng)."
+
+#: src/copysend.c:647
+msgid "Ignoring clipboard-manager requestor."
+msgstr "Bỏ qua bên yêu cầu là trình quản lý clipboard."
+
+#: src/copysend.c:655 src/copysend.c:675
+#, c-format
+msgid "Paste detected; sent: %s"
+msgstr "Đã phát hiện dán; đã gửi: %s"
+
+#: src/copysend.c:660
+msgid "Ignoring request without enabled selection-request trigger."
+msgstr "Bỏ qua yêu cầu khi chưa bật trigger selection-request."
+
+#: src/copysend.c:667
+#, c-format
+msgid "Ignoring early request within system window (%d ms)."
+msgstr "Bỏ qua yêu cầu sớm trong cửa sổ hệ thống (%d ms)."
+
+#: src/notify.c:23
+#, c-format
+msgid "copysend: notify unavailable: %s\n"
+msgstr "copysend: thông báo không khả dụng: %s\n"
+
+#: src/notify.c:43
+#, c-format
+msgid "copysend: notify failed: %s\n"
+msgstr "copysend: gửi thông báo thất bại: %s\n"
+
+#: src/notify.c:51
+msgid "Recovering Clipboard"
+msgstr "Đang khôi phục clipboard"

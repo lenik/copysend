@@ -1,0 +1,106 @@
+.TH copysend 1 "@PROJECT_YEAR@" "@PROJECT_VERSION@" "User Commands"
+.SH NAME
+copysend \- sequential clipboard sender
+.SH SYNOPSIS
+.B copysend
+.RI [ OPTION ]...
+.RI [ FILE ]...
+.br
+.B copysend
+.RI [ OPTION ]...
+.B \-e
+.RI ITEM ...
+.SH DESCRIPTION
+Serve clipboard text items one-by-one on paste requests.
+Each accepted paste request advances to the next item.
+.PP
+Input sources:
+.IP \(bu 2
+Default:
+.I FILE ...
+arguments are treated as input files and parsed by extension.
+.IP \(bu 2
+With no
+.I FILE
+arguments, read stdin as plain chunks.
+.IP \(bu 2
+With
+.BR \-e ,
+treat remaining command-line arguments as literal text items.
+.PP
+Parser selection by file extension:
+.IP \(bu 2
+.B .md
+/
+.B .markdown
+\-> markdown list parser
+.IP \(bu 2
+.B .json
+\-> JSON parser
+.IP \(bu 2
+other \-> chunk parser
+.SH OPTIONS
+.TP
+.BR \-e
+Treat the remaining positional arguments as text items.
+.TP
+.BR \-d ", " \-\-dump
+Dump parsed items and exit.
+.TP
+.BR \-b ", " \-\-blanklines =N
+Use at least
+.I N
+blank lines as chunk separator in plain parser mode.
+.TP
+.BR \-r ", " \-\-raw
+Disable trim and C-escape decoding in text parsing.
+.TP
+.BR \-w ", " \-\-sys-window =MS
+Ignore early read requests for
+.I MS
+milliseconds after claiming clipboard (default: 100).
+.TP
+.BR \-k ", " \-\-key
+Enable key-triggered advance (Ctrl+V or Shift+Insert).
+.TP
+.BR \-s ", " \-\-selection-request
+Enable SelectionRequest-triggered advance.
+.TP
+.BR \-c ", " \-\-cancel
+Exit on SelectionClear.
+.TP
+.BR \-i ", " \-\-ignore
+Skip current item on SelectionClear.
+.TP
+.BR \-n ", " \-\-notify
+Send desktop notifications for pending/recovering states.
+.TP
+.BR \-v ", " \-\-verbose
+Increase log verbosity (repeatable).
+.TP
+.BR \-q ", " \-\-quiet
+Decrease log verbosity.
+.TP
+.BR \-h ", " \-\-help
+Show help and exit.
+.TP
+.B \-\-version
+Show version and license text, then exit.
+.SH EXIT STATUS
+.TP
+.B 0
+Success.
+.TP
+.B 1
+An error occurred (invalid options, unreadable/unparsable input, or runtime error).
+.SH AUTHOR
+Written by @PROJECT_AUTHOR@ <@PROJECT_EMAIL@>.
+.SH COPYRIGHT
+Copyright \(co @PROJECT_YEAR@.
+License AGPL-3.0-or-later. This is free software: you are free to change and
+redistribute it under the terms of the GNU Affero General Public License.
+There is NO WARRANTY, to the extent permitted by law.
+See the LICENSE file in the source distribution for the full license text,
+including supplemental terms stating this project opposes AI exploitation and
+AI hegemony, and rejects mindless MIT-style licensing and politically naive
+BSD-style licensing.

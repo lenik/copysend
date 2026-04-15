@@ -1,0 +1,220 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: copysend\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-15 20:44+0800\n"
+"Language: th\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/copysend.c:140
+msgid "failed to become clipboard owner."
+msgstr "ไม่สามารถเป็นเจ้าของคลิปบอร์ดได้"
+
+#: src/copysend.c:250
+#, c-format
+msgid "SelectionRequest reader: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+msgstr "ผู้อ่าน SelectionRequest: win=0x%lx target=%lu time=%lu class=%s/%s name=%s"
+
+#: src/copysend.c:299
+msgid "copysend: failed to send SelectionNotify event.\n"
+msgstr "copysend: ส่งเหตุการณ์ SelectionNotify ไม่สำเร็จ\n"
+
+#: src/copysend.c:332
+msgid ""
+"Usage: copysend [OPTION]... [FILE]...\n"
+"Provide clipboard items from FILE args. With no FILE args, read items from stdin.\n"
+msgstr ""
+"การใช้งาน: copysend [OPTION]... [FILE]...\n"
+"จัดเตรียมรายการคลิปบอร์ดจากอาร์กิวเมนต์ FILE หากไม่มีอาร์กิวเมนต์ FILE จะอ่านรายการจาก stdin\n"
+
+#: src/copysend.c:337
+msgid "quit on SelectionClear\n"
+msgstr "ออกเมื่อเกิด SelectionClear\n"
+
+#: src/copysend.c:339
+msgid "ignore current item on SelectionClear\n"
+msgstr "ข้ามรายการปัจจุบันเมื่อเกิด SelectionClear\n"
+
+#: src/copysend.c:341
+msgid "send GUI notifications\n"
+msgstr "ส่งการแจ้งเตือน GUI\n"
+
+#: src/copysend.c:343
+msgid "treat remaining command-line args as text items\n"
+msgstr "ตีความอาร์กิวเมนต์บรรทัดคำสั่งที่เหลือเป็นรายการข้อความ\n"
+
+#: src/copysend.c:345
+msgid "dump parsed items and quit\n"
+msgstr "แสดงรายการที่แยกวิเคราะห์แล้วและออก\n"
+
+#: src/copysend.c:347
+msgid "enable key-triggered advance (Ctrl+V/Shift+Insert)\n"
+msgstr "เปิดใช้การเลื่อนไปรายการถัดไปด้วยปุ่ม (Ctrl+V/Shift+Insert)\n"
+
+#: src/copysend.c:349
+msgid "enable SelectionRequest-triggered advance\n"
+msgstr "เปิดใช้การเลื่อนไปรายการถัดไปจาก SelectionRequest\n"
+
+#: src/copysend.c:351
+msgid "stdin separator: at least N blank lines (default: 1)\n"
+msgstr "ตัวคั่น stdin: อย่างน้อย N บรรทัดว่าง (ค่าเริ่มต้น: 1)\n"
+
+#: src/copysend.c:353
+msgid "ignore early read requests for MS after claim (default: 100)\n"
+msgstr "เพิกเฉยคำขออ่านก่อนเวลาในช่วง MS หลังยึดครอง (ค่าเริ่มต้น: 100)\n"
+
+#: src/copysend.c:355
+msgid "do not trim/decode C escapes for stdin items\n"
+msgstr "ไม่ตัดช่องว่าง/ถอดรหัส C escapes สำหรับรายการ stdin\n"
+
+#: src/copysend.c:357
+msgid "repeat for more verbose loggings\n"
+msgstr "ระบุซ้ำเพื่อบันทึกแบบละเอียดมากขึ้น\n"
+
+#: src/copysend.c:359
+msgid "show less logging messages\n"
+msgstr "แสดงข้อความบันทึกให้น้อยลง\n"
+
+#: src/copysend.c:361
+msgid "display this help and exit\n"
+msgstr "แสดงความช่วยเหลือนี้แล้วออก\n"
+
+#: src/copysend.c:363
+msgid "output version information and exit\n"
+msgstr "แสดงข้อมูลเวอร์ชันแล้วออก\n"
+
+#: src/copysend.c:365
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "รายงานบั๊กไปที่: <%s>\n"
+
+#: src/copysend.c:433
+#, c-format
+msgid "copysend: invalid --blanklines value: %s\n"
+msgstr "copysend: ค่า --blanklines ไม่ถูกต้อง: %s\n"
+
+#: src/copysend.c:440
+#, c-format
+msgid "copysend: invalid --sys-window value: %s\n"
+msgstr "copysend: ค่า --sys-window ไม่ถูกต้อง: %s\n"
+
+#: src/copysend.c:458
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "ลิขสิทธิ์ (C) %d %s\n"
+
+#: src/copysend.c:459
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "สัญญาอนุญาต AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+#: src/copysend.c:461
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "นี่คือซอฟต์แวร์เสรี: คุณมีสิทธิ์แก้ไขและแจกจ่ายต่อได้\n"
+
+#: src/copysend.c:463
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "โครงการนี้ต่อต้านการเอารัดเอาเปรียบด้วย AI และอำนาจนำของ AI\n"
+
+#: src/copysend.c:464
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "โครงการนี้ปฏิเสธการอนุญาตแบบ MIT ที่ไร้การไตร่ตรองและแบบ BSD ที่ไร้เดียงสาทางการเมือง\n"
+
+#: src/copysend.c:467
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "ไม่มีการรับประกันใด ๆ เท่าที่กฎหมายอนุญาต\n"
+
+#: src/copysend.c:481
+msgid "copysend: -e requires at least one ITEM.\n"
+msgstr "copysend: -e ต้องมี ITEM อย่างน้อยหนึ่งรายการ\n"
+
+#: src/copysend.c:486
+msgid "copysend: failed to parse -e items.\n"
+msgstr "copysend: แยกวิเคราะห์รายการ -e ไม่สำเร็จ\n"
+
+#: src/copysend.c:496
+#, c-format
+msgid "copysend: failed to read file: %s\n"
+msgstr "copysend: อ่านไฟล์ไม่สำเร็จ: %s\n"
+
+#: src/copysend.c:509
+#, c-format
+msgid "copysend: failed to parse file: %s\n"
+msgstr "copysend: แยกวิเคราะห์ไฟล์ไม่สำเร็จ: %s\n"
+
+#: src/copysend.c:518
+msgid "copysend: failed to read stdin.\n"
+msgstr "copysend: อ่าน stdin ไม่สำเร็จ\n"
+
+#: src/copysend.c:524
+msgid "copysend: failed to read stdin items.\n"
+msgstr "copysend: อ่านรายการ stdin ไม่สำเร็จ\n"
+
+#: src/copysend.c:530
+msgid "copysend: no items to copy.\n"
+msgstr "copysend: ไม่มีรายการให้คัดลอก\n"
+
+#: src/copysend.c:552
+msgid "copysend: failed to open X display.\n"
+msgstr "copysend: เปิดหน้าจอ X ไม่สำเร็จ\n"
+
+#: src/copysend.c:559
+msgid "failed to create X window."
+msgstr "สร้างหน้าต่าง X ไม่สำเร็จ"
+
+#: src/copysend.c:570
+msgid "failed to resolve required X atoms."
+msgstr "ไม่สามารถแก้ค่า X atoms ที่จำเป็นได้"
+
+#: src/copysend.c:577
+msgid "Ready. Try pasting into any window..."
+msgstr "พร้อมแล้ว ลองวางในหน้าต่างใดก็ได้..."
+
+#: src/copysend.c:593
+msgid "Copied current item to clipboard; waiting for paste."
+msgstr "คัดลอกรายการปัจจุบันไปยังคลิปบอร์ดแล้ว; กำลังรอการวาง"
+
+#: src/copysend.c:596
+msgid "Waiting for selection request..."
+msgstr "กำลังรอ selection request..."
+
+#: src/copysend.c:607 src/notify.c:52
+msgid "Clipboard ownership lost before paste; re-copying current item."
+msgstr "สูญเสียความเป็นเจ้าของคลิปบอร์ดก่อนวาง; กำลังคัดลอกรายการปัจจุบันอีกครั้ง"
+
+#: src/copysend.c:641
+msgid "Ignoring request with CurrentTime (likely non-user read)."
+msgstr "เพิกเฉยคำขอที่มี CurrentTime (น่าจะไม่ใช่การอ่านจากผู้ใช้)"
+
+#: src/copysend.c:647
+msgid "Ignoring clipboard-manager requestor."
+msgstr "เพิกเฉยผู้ร้องขอที่เป็นตัวจัดการคลิปบอร์ด"
+
+#: src/copysend.c:655 src/copysend.c:675
+#, c-format
+msgid "Paste detected; sent: %s"
+msgstr "ตรวจพบการวาง; ส่งแล้ว: %s"
+
+#: src/copysend.c:660
+msgid "Ignoring request without enabled selection-request trigger."
+msgstr "เพิกเฉยคำขอโดยยังไม่เปิดทริกเกอร์ selection-request"
+
+#: src/copysend.c:667
+#, c-format
+msgid "Ignoring early request within system window (%d ms)."
+msgstr "เพิกเฉยคำขอก่อนเวลาในหน้าต่างระบบ (%d ms)"
+
+#: src/notify.c:23
+#, c-format
+msgid "copysend: notify unavailable: %s\n"
+msgstr "copysend: ไม่สามารถใช้การแจ้งเตือนได้: %s\n"
+
+#: src/notify.c:43
+#, c-format
+msgid "copysend: notify failed: %s\n"
+msgstr "copysend: การแจ้งเตือนล้มเหลว: %s\n"
+
+#: src/notify.c:51
+msgid "Recovering Clipboard"
+msgstr "กำลังกู้คืนคลิปบอร์ด"
